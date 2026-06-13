@@ -1,6 +1,6 @@
 {
   "name": "@n8n-dev/n8n-nodes-apisetu-gov-hpsssb",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "HPSSSB portal issues online admit cards and certificates for Himachal Pradesh government services.",
   "license": "MIT",
   "homepage": "https://n8n-code.github.io/n8n-dev/#/n8n-nodes-apisetu-gov-hpsssb",
